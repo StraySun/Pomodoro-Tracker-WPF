@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37216.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Pomodoro Tracker WPF", "Pomodoro Tracker WPF\Pomodoro Tracker WPF.csproj", "{575A3BC7-AA18-4CF5-9E06-C45F8827445A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{575A3BC7-AA18-4CF5-9E06-C45F8827445A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{575A3BC7-AA18-4CF5-9E06-C45F8827445A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{575A3BC7-AA18-4CF5-9E06-C45F8827445A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{575A3BC7-AA18-4CF5-9E06-C45F8827445A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8FE855E8-FAE6-4F6A-A7E5-D28011E665C7}
+	EndGlobalSection
+EndGlobal
